@@ -1,0 +1,3 @@
+.tools/
+node-v*-win-x64.zip
+static/hello-world/node_modules/
